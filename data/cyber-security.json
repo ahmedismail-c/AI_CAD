@@ -1,0 +1,12 @@
+{
+    "name": "Cyper-Security",
+    "icon": "fa-shield-alt",
+    "color": "#ef4444",
+    "revenue": 3.4,
+    "growth": 27,
+    "quarterly": [81, 85, 93, 102],
+    "employees": 41,
+    "projects": 19,
+    "clients": ["BankSecure", "GovAgency", "HealthData"],
+    "monthlyData": [78, 80, 81, 84, 85, 88, 91, 93, 96, 99, 101, 102]
+}

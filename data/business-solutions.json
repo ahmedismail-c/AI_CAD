@@ -1,0 +1,12 @@
+{
+    "name": "Business Solutions",
+    "icon": "fa-briefcase",
+    "color": "#3b82f6",
+    "revenue": 2.4,
+    "growth": 14,
+    "quarterly": [64, 72, 85, 91],
+    "employees": 45,
+    "projects": 23,
+    "clients": ["TechCorp", "FinanceInc", "RetailGroup"],
+    "monthlyData": [58, 62, 64, 68, 72, 75, 78, 82, 85, 88, 90, 91]
+}

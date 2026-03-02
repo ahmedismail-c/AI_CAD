@@ -1,0 +1,12 @@
+{
+    "name": "Media Production",
+    "icon": "fa-film",
+    "color": "#ec4899",
+    "revenue": 3.1,
+    "growth": 9,
+    "quarterly": [70, 75, 79, 88],
+    "employees": 38,
+    "projects": 15,
+    "clients": ["StudioA", "ProductionCo", "NetworkTV"],
+    "monthlyData": [68, 69, 70, 72, 75, 76, 78, 79, 81, 84, 86, 88]
+}

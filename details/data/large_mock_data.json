@@ -1,0 +1,506 @@
+{
+    "business_solutions": [
+        {
+            "month": "January",
+            "projects": 10,
+            "clients": 30,
+            "revenue": 100000,
+            "satisfaction": 85
+        },
+        {
+            "month": "February",
+            "projects": 11,
+            "clients": 31,
+            "revenue": 102500,
+            "satisfaction": 86
+        },
+        {
+            "month": "March",
+            "projects": 12,
+            "clients": 32,
+            "revenue": 105000,
+            "satisfaction": 87
+        },
+        {
+            "month": "April",
+            "projects": 13,
+            "clients": 33,
+            "revenue": 107500,
+            "satisfaction": 88
+        },
+        {
+            "month": "May",
+            "projects": 14,
+            "clients": 34,
+            "revenue": 110000,
+            "satisfaction": 89
+        },
+        {
+            "month": "June",
+            "projects": 10,
+            "clients": 35,
+            "revenue": 112500,
+            "satisfaction": 85
+        },
+        {
+            "month": "July",
+            "projects": 11,
+            "clients": 36,
+            "revenue": 115000,
+            "satisfaction": 86
+        },
+        {
+            "month": "August",
+            "projects": 12,
+            "clients": 37,
+            "revenue": 117500,
+            "satisfaction": 87
+        },
+        {
+            "month": "September",
+            "projects": 13,
+            "clients": 38,
+            "revenue": 120000,
+            "satisfaction": 88
+        },
+        {
+            "month": "October",
+            "projects": 14,
+            "clients": 39,
+            "revenue": 122500,
+            "satisfaction": 89
+        },
+        {
+            "month": "November",
+            "projects": 10,
+            "clients": 30,
+            "revenue": 125000,
+            "satisfaction": 85
+        },
+        {
+            "month": "December",
+            "projects": 11,
+            "clients": 31,
+            "revenue": 127500,
+            "satisfaction": 86
+        }
+    ],
+    "digital_marketing": [
+        {
+            "campaigns": 25,
+            "reach": 150000,
+            "ctr": 3.0,
+            "conversion": 2.0
+        },
+        {
+            "campaigns": 26,
+            "reach": 155000,
+            "ctr": 3.2,
+            "conversion": 2.3
+        },
+        {
+            "campaigns": 27,
+            "reach": 160000,
+            "ctr": 3.4,
+            "conversion": 2.6
+        },
+        {
+            "campaigns": 28,
+            "reach": 165000,
+            "ctr": 3.0,
+            "conversion": 2.9
+        },
+        {
+            "campaigns": 29,
+            "reach": 170000,
+            "ctr": 3.2,
+            "conversion": 2.0
+        },
+        {
+            "campaigns": 30,
+            "reach": 175000,
+            "ctr": 3.4,
+            "conversion": 2.3
+        },
+        {
+            "campaigns": 31,
+            "reach": 180000,
+            "ctr": 3.0,
+            "conversion": 2.6
+        },
+        {
+            "campaigns": 32,
+            "reach": 185000,
+            "ctr": 3.2,
+            "conversion": 2.9
+        },
+        {
+            "campaigns": 33,
+            "reach": 190000,
+            "ctr": 3.4,
+            "conversion": 2.0
+        },
+        {
+            "campaigns": 34,
+            "reach": 195000,
+            "ctr": 3.0,
+            "conversion": 2.3
+        },
+        {
+            "campaigns": 35,
+            "reach": 200000,
+            "ctr": 3.2,
+            "conversion": 2.6
+        },
+        {
+            "campaigns": 36,
+            "reach": 205000,
+            "ctr": 3.4,
+            "conversion": 2.9
+        }
+    ],
+    "media_production": [
+        {
+            "videos": 15,
+            "hours": 180,
+            "reviews": 4.5,
+            "completed": 10
+        },
+        {
+            "videos": 16,
+            "hours": 190,
+            "reviews": 4.6,
+            "completed": 11
+        },
+        {
+            "videos": 17,
+            "hours": 200,
+            "reviews": 4.7,
+            "completed": 12
+        },
+        {
+            "videos": 18,
+            "hours": 210,
+            "reviews": 4.5,
+            "completed": 13
+        },
+        {
+            "videos": 19,
+            "hours": 220,
+            "reviews": 4.6,
+            "completed": 14
+        },
+        {
+            "videos": 20,
+            "hours": 230,
+            "reviews": 4.7,
+            "completed": 15
+        },
+        {
+            "videos": 21,
+            "hours": 240,
+            "reviews": 4.5,
+            "completed": 16
+        },
+        {
+            "videos": 22,
+            "hours": 250,
+            "reviews": 4.6,
+            "completed": 17
+        },
+        {
+            "videos": 23,
+            "hours": 260,
+            "reviews": 4.7,
+            "completed": 18
+        },
+        {
+            "videos": 24,
+            "hours": 270,
+            "reviews": 4.5,
+            "completed": 19
+        },
+        {
+            "videos": 25,
+            "hours": 280,
+            "reviews": 4.6,
+            "completed": 20
+        },
+        {
+            "videos": 26,
+            "hours": 290,
+            "reviews": 4.7,
+            "completed": 21
+        }
+    ],
+    "graphic_designs": [
+        {
+            "designs": 80,
+            "tools": [
+                "Photoshop",
+                "Illustrator",
+                "Figma"
+            ],
+            "feedback": 90,
+            "revisions": 40
+        },
+        {
+            "designs": 82,
+            "tools": [
+                "Photoshop",
+                "Illustrator",
+                "Figma"
+            ],
+            "feedback": 91,
+            "revisions": 41
+        },
+        {
+            "designs": 84,
+            "tools": [
+                "Photoshop",
+                "Illustrator",
+                "Figma"
+            ],
+            "feedback": 92,
+            "revisions": 42
+        },
+        {
+            "designs": 86,
+            "tools": [
+                "Photoshop",
+                "Illustrator",
+                "Figma"
+            ],
+            "feedback": 93,
+            "revisions": 43
+        },
+        {
+            "designs": 88,
+            "tools": [
+                "Photoshop",
+                "Illustrator",
+                "Figma"
+            ],
+            "feedback": 94,
+            "revisions": 44
+        },
+        {
+            "designs": 90,
+            "tools": [
+                "Photoshop",
+                "Illustrator",
+                "Figma"
+            ],
+            "feedback": 90,
+            "revisions": 45
+        },
+        {
+            "designs": 92,
+            "tools": [
+                "Photoshop",
+                "Illustrator",
+                "Figma"
+            ],
+            "feedback": 91,
+            "revisions": 46
+        },
+        {
+            "designs": 94,
+            "tools": [
+                "Photoshop",
+                "Illustrator",
+                "Figma"
+            ],
+            "feedback": 92,
+            "revisions": 47
+        },
+        {
+            "designs": 96,
+            "tools": [
+                "Photoshop",
+                "Illustrator",
+                "Figma"
+            ],
+            "feedback": 93,
+            "revisions": 48
+        },
+        {
+            "designs": 98,
+            "tools": [
+                "Photoshop",
+                "Illustrator",
+                "Figma"
+            ],
+            "feedback": 94,
+            "revisions": 49
+        },
+        {
+            "designs": 100,
+            "tools": [
+                "Photoshop",
+                "Illustrator",
+                "Figma"
+            ],
+            "feedback": 90,
+            "revisions": 50
+        },
+        {
+            "designs": 102,
+            "tools": [
+                "Photoshop",
+                "Illustrator",
+                "Figma"
+            ],
+            "feedback": 91,
+            "revisions": 51
+        }
+    ],
+    "web_development": [
+        {
+            "websites": 20,
+            "bugs": 100,
+            "commits": 800,
+            "deployments": 15
+        },
+        {
+            "websites": 21,
+            "bugs": 105,
+            "commits": 850,
+            "deployments": 16
+        },
+        {
+            "websites": 22,
+            "bugs": 110,
+            "commits": 900,
+            "deployments": 17
+        },
+        {
+            "websites": 23,
+            "bugs": 115,
+            "commits": 950,
+            "deployments": 18
+        },
+        {
+            "websites": 24,
+            "bugs": 120,
+            "commits": 1000,
+            "deployments": 19
+        },
+        {
+            "websites": 25,
+            "bugs": 125,
+            "commits": 1050,
+            "deployments": 20
+        },
+        {
+            "websites": 26,
+            "bugs": 130,
+            "commits": 1100,
+            "deployments": 21
+        },
+        {
+            "websites": 27,
+            "bugs": 135,
+            "commits": 1150,
+            "deployments": 22
+        },
+        {
+            "websites": 28,
+            "bugs": 140,
+            "commits": 1200,
+            "deployments": 23
+        },
+        {
+            "websites": 29,
+            "bugs": 145,
+            "commits": 1250,
+            "deployments": 24
+        },
+        {
+            "websites": 30,
+            "bugs": 150,
+            "commits": 1300,
+            "deployments": 25
+        },
+        {
+            "websites": 31,
+            "bugs": 155,
+            "commits": 1350,
+            "deployments": 26
+        }
+    ],
+    "cyber_security": [
+        {
+            "threats": 500,
+            "scans": 30,
+            "uptime": 99.9,
+            "incidents": 0
+        },
+        {
+            "threats": 520,
+            "scans": 31,
+            "uptime": 99.92,
+            "incidents": 1
+        },
+        {
+            "threats": 540,
+            "scans": 32,
+            "uptime": 99.94000000000001,
+            "incidents": 2
+        },
+        {
+            "threats": 560,
+            "scans": 33,
+            "uptime": 99.9,
+            "incidents": 0
+        },
+        {
+            "threats": 580,
+            "scans": 34,
+            "uptime": 99.92,
+            "incidents": 1
+        },
+        {
+            "threats": 600,
+            "scans": 35,
+            "uptime": 99.94000000000001,
+            "incidents": 2
+        },
+        {
+            "threats": 620,
+            "scans": 36,
+            "uptime": 99.9,
+            "incidents": 0
+        },
+        {
+            "threats": 640,
+            "scans": 37,
+            "uptime": 99.92,
+            "incidents": 1
+        },
+        {
+            "threats": 660,
+            "scans": 38,
+            "uptime": 99.94000000000001,
+            "incidents": 2
+        },
+        {
+            "threats": 680,
+            "scans": 39,
+            "uptime": 99.9,
+            "incidents": 0
+        },
+        {
+            "threats": 700,
+            "scans": 40,
+            "uptime": 99.92,
+            "incidents": 1
+        },
+        {
+            "threats": 720,
+            "scans": 41,
+            "uptime": 99.94000000000001,
+            "incidents": 2
+        }
+    ]
+}

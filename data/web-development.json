@@ -1,0 +1,12 @@
+{
+    "name": "Web Development",
+    "icon": "fa-code",
+    "color": "#10b981",
+    "revenue": 2.9,
+    "growth": 18,
+    "quarterly": [72, 78, 88, 97],
+    "employees": 52,
+    "projects": 31,
+    "clients": ["StartupInc", "EnterpriseLtd", "EcomPlatform"],
+    "monthlyData": [68, 70, 72, 76, 78, 82, 86, 88, 92, 95, 96, 97]
+}

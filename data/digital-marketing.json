@@ -1,0 +1,12 @@
+{
+    "name": "Digital Marketing",
+    "icon": "fa-chart-line",
+    "color": "#f97316",
+    "revenue": 1.8,
+    "growth": 21,
+    "quarterly": [58, 69, 82, 94],
+    "employees": 32,
+    "projects": 28,
+    "clients": ["BrandX", "EcomStore", "MediaGroup"],
+    "monthlyData": [52, 55, 58, 63, 69, 72, 78, 82, 86, 90, 92, 94]
+}

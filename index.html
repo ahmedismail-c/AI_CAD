@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Branch Dashboard · Company Analytics</title>
+    <!-- Chart.js 3 -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.js"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Header -->
+        <header class="dash-header">
+            <div class="header-content">
+                <h1>
+                    <i class="fas fa-chart-network"></i>
+                    Branch<span class="light">IQ</span>
+                </h1>
+                <p class="subtitle">Real-time Company analytics · six specialized divisions</p>
+            </div>
+            <div class="header-actions">
+                <button id="details" class="btn btn-warning">
+                    <a href="/details" id="details" class="btn btn-warning text-decoration-none">
+                      <i class="fas fa-info-circle"></i> Detailed Cards
+                    </a>
+                </button>
+                <button id="refreshData" class="btn btn-primary">
+                    <i class="fas fa-sync-alt"></i> Refresh Company Data
+                </button>
+                <div class="date-badge">
+                    <i class="far fa-calendar-alt"></i> Q1-Q4 2026
+                </div>
+            </div>
+        </header>
+
+        <!-- Branch Tags / Quick Filter -->
+        <div class="branch-filter" id="branchFilter">
+            <!-- Dynamically populated by JS -->
+        </div>
+
+        <!-- KPI Summary Cards -->
+        <div class="kpi-grid" id="kpiGrid">
+            <!-- Dynamically populated by JS -->
+        </div>
+
+        <!-- Main Charts Grid -->
+        <div class="chart-grid" id="chartGrid">
+            <!-- Dynamically populated by JS -->
+        </div>
+
+        <!-- Comparative Analytics Section -->
+        <section class="analytics-section">
+            <h2 class="section-title">
+                <i class="fas fa-chart-bar"></i>
+                Comparative Overview
+            </h2>
+            <div class="comparative-grid">
+                <div class="comparative-card" id="revenueChart">
+                    <canvas id="revenueComparisonChart"></canvas>
+                </div>
+                <div class="comparative-card" id="growthChart">
+                    <canvas id="growthComparisonChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Data Table Section -->
+        <section class="table-section">
+            <h2 class="section-title">
+                <i class="fas fa-table"></i>
+                Detailed Branch Data
+            </h2>
+            <div class="table-container">
+                <table class="data-table" id="branchTable">
+                    <thead>
+                        <tr>
+                            <th>Branch</th>
+                            <th>Revenue (M)</th>
+                            <th>Growth %</th>
+                            <th>Q1</th>
+                            <th>Q2</th>
+                            <th>Q3</th>
+                            <th>Q4</th>
+                            <th>Trend</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody">
+                        <!-- Dynamically populated -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="dashboard-footer">
+            <p><i class="fas fa-database"></i> Company data updated in real-time · JSON-driven · Chart.js visualizations</p>
+        </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/charts.js"></script>
+</body>
+</html>
